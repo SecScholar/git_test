@@ -1,2 +1,3 @@
 # git_test
-test repo for learning git
+create test repo for learning git
+"Hello Odin!"
